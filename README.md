@@ -1,7 +1,8 @@
 # OGN Frequency Offset Monitor
 
 Monitor an aircraft's frequency offset from the OGN APRS stream and report
-measurements by receiving station.
+measurements by several receiving station. From that report each station's ppm
+may be corrected accordingly but should be verified using similar methods.
 
 The script collects frequency offset measurements between an aircraft's
 transmitter and the stations receiving its signal. It calculates an ongoing
